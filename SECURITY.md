@@ -4,7 +4,7 @@
 
 Thank you for helping keep Famedly’s systems and users safe. We appreciate responsible security research and coordinated vulnerability disclosure.
 
-This policy is published by Famedly GmbH at [famedly.com/security](https://famedly.com/security) and constitutes authorisation to perform proportionate security testing solely for the purpose of identifying and reporting security vulnerabilities, provided the testing is conducted in accordance with this policy.
+This policy is published by Famedly GmbH at [famedly.com/responsible-vulnerability-disclosure](https://famedly.com/responsible-vulnerability-disclosure) and constitutes authorisation to perform proportionate security testing solely for the purpose of identifying and reporting security vulnerabilities, provided the testing is conducted in accordance with this policy.
 
 If you believe you have identified a security vulnerability in a Famedly system, product, or repository, report it through one of the following channels:
 
